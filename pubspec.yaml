@@ -1,0 +1,23 @@
+name: remote_desk_app
+description: Cross-platform Android & iOS Remote Desktop Client (RDP & VNC) with IP address, port, and username/password authentication.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Zero external pub dependencies required!
+  # Secure credential storage (Android Keystore / iOS Keychain) and .rdp/.rdp://
+  # handoff are wired directly via native MethodChannels in MainActivity.kt and
+  # AppDelegate.swift.
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
