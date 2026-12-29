@@ -217,5 +217,5 @@ Future<void> main() async {
   await vncServer.close();
 
   stdout.writeln('\nSummary: $_passed passed, $_failed failed');
-  if (_failed > 0) exit(1);
+  exit(_failed > 0 ? 1 : 0);
 }
